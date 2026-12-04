@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#213e34">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Ecuestriana · Gestión Real Center</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Barra lateral (Escritorio) -->
+    <aside class="sidebar" aria-label="Navegación principal">
+      <div class="sidebar-brand">
+        <img src="assets/emblem.jpg" alt="Emblema Ecuestriana" width="42" height="42">
+        <div>
+          <span class="brand-name">Ecuestriana</span>
+          <small class="brand-sub">REAL CENTER · GESTIÓN</small>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="desktopNav">
+        <button type="button" class="nav-btn is-active" data-view="inicio" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z"/></svg>
+          <span>Inicio</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="horario">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 14h3M13 14h3M8 18h3"/></svg>
+          <span>Horario</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="asistencia">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          <span>Asistencia</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="alumnos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span>Alumnos y progreso</span>
+        </button>
+        <button type="button" class="nav-btn" data-view="cobranza">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
+          <span>Cobranza</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button type="button" class="sidebar-tool" id="openDataModalDesktop">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3-3 3 3"/></svg>
+          <span>Excel y respaldos</span>
+        </button>
+        <p class="storage-pill" title="Los cambios se guardan automáticamente en este dispositivo">
+          <span class="dot-live"></span> Guardado local activo
+        </p>
+      </div>
+    </aside>
+
+    <!-- Cabecera superior (Móvil y barra contextual) -->
+    <header class="topbar">
+      <div class="topbar-mobile-brand">
+        <img src="assets/emblem.jpg" alt="Ecuestriana" width="34" height="34">
+        <div>
+          <span class="topbar-title" id="topbarTitle">Inicio</span>
+          <small class="topbar-sub" id="topbarSub">Ecuestriana · Real Center</small>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn mobile-only" id="openDataModalMobile" aria-label="Importar Excel y respaldos" title="Excel y respaldos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3-3 3 3"/></svg>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="quickAddBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          <span id="quickAddLabel">Nueva clase</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Contenido principal dinámico -->
+    <main class="main-content" id="mainContent" tabindex="-1"></main>
+
+    <!-- Navegación inferior fija (Móvil) -->
+    <nav class="bottom-nav" id="mobileNav" aria-label="Navegación móvil">
+      <button type="button" class="bottom-nav-btn is-active" data-view="inicio" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z"/></svg>
+        <span>Inicio</span>
+      </button>
+      <button type="button" class="bottom-nav-btn" data-view="horario">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+        <span>Horario</span>
+      </button>
+      <button type="button" class="bottom-nav-btn" data-view="asistencia">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>Asistencia</span>
+      </button>
+      <button type="button" class="bottom-nav-btn" data-view="alumnos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+        <span>Alumnos</span>
+      </button>
+      <button type="button" class="bottom-nav-btn" data-view="cobranza">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+        <span>Cobranza</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Diálogo genérico reutilizable para formularios, ficha de alumno, cobros y datos -->
+  <dialog class="app-dialog" id="appDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-header">
+      <div>
+        <h2 id="dialogTitle">Título</h2>
+        <p id="dialogSubtitle" class="dialog-subtitle"></p>
+      </div>
+      <button type="button" class="dialog-close" id="dialogCloseBtn" aria-label="Cerrar">&times;</button>
+    </div>
+    <div class="dialog-body" id="dialogBody"></div>
+  </dialog>
+
+  <!-- Notificación tipo toast -->
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite"></div>
+
+  <script src="js/seed-data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/xlsx-import.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
